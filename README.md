@@ -152,7 +152,7 @@ It demonstrates how a trained model can be integrated into a simple interactive 
 **Bhavana Liz John**
 
 Student – Machine Learning & Data Analytics
-=======
+
 # Netflix-Classifier
 Netflix Dataset Explorer and Movie / TV Show Classifier built with Streamlit and Machine Learning
 >>>>>>> b036860e11da69880fa58ada4b38480162bfd166
